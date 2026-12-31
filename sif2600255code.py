@@ -25,6 +25,10 @@ def check_attendance():
     if not student_name:
         student_name = "Student"
 
+    course_name = input("Enter course name:").strip()
+    if not course_name:
+        course_name = "Not specified"
+
     total_classes = get_non_negative_int("Enter total classes held: ")
 
     if total_classes == 0:
@@ -49,6 +53,7 @@ def check_attendance():
 
     print("\n--- Attendance Report ---")
     print(f"Student Name: {student_name.title()}")
+    print(f"Couse: {coursename.title()}")
     print(f"Total Classes Held: {total_classes}")
     print(f"Classes Attended: {attended_classes}")
     print(f"Attendance Percentage: {attendance_percentage:.2f}%")
